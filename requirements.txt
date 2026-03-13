@@ -1,0 +1,14 @@
+PyQt6==6.7.0
+PyQt6-Qt6==6.7.3
+PyQt6_sip==13.11.0
+pandas==2.2.0
+openpyxl==3.1.2
+XlsxWriter==3.1.9
+pillow==12.1.1
+reportlab==4.1.0
+python-dateutil==2.9.0.post0
+pytz==2025.2
+tzdata==2025.3
+tzlocal==5.3.1
+numpy==1.26.4
+et_xmlfile==2.0.0
